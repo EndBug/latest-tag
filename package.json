@@ -28,7 +28,7 @@
     "@types/node": "^22.7.4",
     "@typescript-eslint/eslint-plugin": "^8.3.0",
     "@vercel/ncc": "^0.38.2",
-    "gts": "^5.3.1",
+    "gts": "^7.0.0",
     "husky": "^9.1.6",
     "typescript": "^5.4.3"
   },
